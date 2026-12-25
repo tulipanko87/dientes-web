@@ -50,8 +50,7 @@
         "description": "Komplexné vstupné vyšetrenie a nastavenie individuálneho plánu starostlivosti podľa potrieb pacienta.",
         "shortDescription": "",
         "price": 45,
-        "durationMinutes": 60,
-        "image": ""
+        "durationMinutes": 60
       },
       {
         "id": "pravidelna",
@@ -62,8 +61,7 @@
         "description": "Udržiavacie ošetrenie  do 4 mesiacov po vstupnej dentálnej hygiene.",
         "shortDescription": "",
         "price": 40,
-        "durationMinutes": 45,
-        "image": ""
+        "durationMinutes": 45
       },
       {
         "id": "deti do 10 rokov",
@@ -74,8 +72,7 @@
         "description": "Šetrná dentálna hygiena zameraná na prevenciu vzniku kazu a budovanie správnych hygienických návykov u detí.",
         "shortDescription": "",
         "price": 35,
-        "durationMinutes": 30,
-        "image": ""
+        "durationMinutes": 30
       },
       {
         "id": "sluzba-4",
@@ -86,8 +83,7 @@
         "description": "Zmiernenie citlivosti zubných krčkov, ktoré reagujú na studené, teplé alebo sladké podnety.",
         "shortDescription": "",
         "price": 10,
-        "durationMinutes": 45,
-        "image": ""
+        "durationMinutes": 45
       },
       {
         "id": "domace bielenie",
@@ -98,8 +94,7 @@
         "description": "Individuálne zhotovené nosiče a postupné bielenie v pohodlí domova.",
         "shortDescription": "",
         "price": 180,
-        "durationMinutes": 45,
-        "image": ""
+        "durationMinutes": 45
       },
       {
         "id": "Ambulantne bielenie",
@@ -110,8 +105,7 @@
         "description": "Profesionálne bielenie zubov v ambulancii pre rýchly výsledok",
         "shortDescription": "",
         "price": 240,
-        "durationMinutes": 45,
-        "image": ""
+        "durationMinutes": 45
       },
       {
         "id": "Kombinované bielenie ",
@@ -122,8 +116,7 @@
         "description": "Kombinácia ambulantného a domáceho bielenia pre dlhodobý výsledok.",
         "shortDescription": "",
         "price": 350,
-        "durationMinutes": 45,
-        "image": ""
+        "durationMinutes": 45
       }
     ]
   },
@@ -263,7 +256,13 @@
     "daysAhead": 90,
     "slotMinutes": 45,
     "minimumNoticeHours": 0,
-    "extraOpenDates": [],
+    "extraOpenDates": [
+      {
+        "date": "2026-12-27T21:04:02.975Z",
+        "startTime": "08:00",
+        "endTime": "17:00"
+      }
+    ],
     "closedDateRanges": [
       {
         "startDate": "2026-08-14T00:00:00.000Z",
