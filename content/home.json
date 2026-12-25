@@ -266,6 +266,11 @@
         "date": "2026-12-29T21:09:43.096Z",
         "startTime": "08:00",
         "endTime": "17:00"
+      },
+      {
+        "date": "2026-12-30T21:10:13.481Z",
+        "startTime": "08:00",
+        "endTime": "17:00"
       }
     ],
     "closedDateRanges": [
