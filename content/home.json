@@ -50,7 +50,7 @@
         "description": "Komplexné vstupné vyšetrenie a nastavenie individuálneho plánu starostlivosti podľa potrieb pacienta.",
         "shortDescription": "",
         "price": 45,
-        "durationMinutes": 60
+        "durationMinutes": 45
       },
       {
         "id": "pravidelna",
